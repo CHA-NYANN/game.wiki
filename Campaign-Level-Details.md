@@ -1,4 +1,3 @@
-# Campaign Level Details
 
 ## Campaign Structure
 - One Tutorial Campaign must be completed before access to subsequent campaigns is granted.
